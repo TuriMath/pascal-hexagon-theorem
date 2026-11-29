@@ -1,0 +1,14 @@
+{
+  "slug": "PascalHexagon",
+  "issue": "TuriMath/pascal-hexagon-theorem#1",
+  "tier": 2,
+  "source": "Freek Wiedijk, Formalizing 100 Theorems, item 28; Wikipedia 'Pascal's theorem'; Pascal, Essay pour les coniques (1640)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Matrix.exists_mulVec_eq_zero_iff", "crossProduct_ne_zero_iff_linearIndependent", "LinearIndependent.pair_iff", "Submodule.mem_span_pair", "Matrix.det_mul", "Matrix.det_succ_row_zero", "Matrix.det_fin_three"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved in coordinates (statement B) and transported to A by Equiv. Core: det[(AB x DE),(BC x EF),(CD x FA)] = -det of the 6x6 Veronese matrix of the six points (polynomial identity, checked by ring), which vanishes because the conic's coefficient vector is a kernel vector. Non-degeneracy gives: no three of the points collinear (a totally isotropic line is impossible, det(R M R^T) argument), so opposite sides are distinct lines and every meeting point is a scalar multiple of the cross product of the two side normals."
+}

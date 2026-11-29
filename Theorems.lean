@@ -2,3 +2,4 @@
 import Theorems.PascalHexagon.A
 import Theorems.PascalHexagon.B
 import Theorems.PascalHexagon.Equiv
+import Theorems.PascalHexagon.Proof
