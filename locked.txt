@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+ccee57e4509165b2375ecf35efc1c6d0f589537370f4974b4ae99641139143f3  Theorems/PascalHexagon/A.lean
+8ccd70033af293bf76677a24c2876abe9febab7a2c2cd49fd0601ee545265af5  Theorems/PascalHexagon/B.lean
+2555dda34afedebd74cea5b8fb91659667d0a67e950647e87d1ad435163e7513  Theorems/PascalHexagon/Equiv.lean
