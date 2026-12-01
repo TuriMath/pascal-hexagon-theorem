@@ -1,6 +1,6 @@
 # Pascal's hexagon theorem
 
-For a hexagon inscribed in a conic, the three pairs of opposite sides meet in collinear points.
+For six distinct points on a non-degenerate conic in the real projective plane, the three pairs of opposite sides of the hexagon ABCDEF meet in three collinear points.
 
 **Source:** Wikipedia, "Pascal's theorem"; Freek Wiedijk, *Formalizing 100 Theorems*, item 28.
 **Status:** verified, Tier 2.
